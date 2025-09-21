@@ -3,14 +3,7 @@ import { useState } from 'react';
 export default function UserInput() {
 
 
-  function handleChange(inputIdentifier, newValue) {
-    setUserInput((prevUserInput) => {
-      return {
-        ...prevUserInput,
-        [inputIdentifier]: newValue,
-      };
-    });
-  }
+  
 
   return (
     <section id="user-input">
