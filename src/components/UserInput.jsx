@@ -39,7 +39,7 @@ export default function UserInput({onChange, userInput}) {
             type="number"
             required
             value={userInput.duration}
-            onChange={(e) => onChange('Duration', e.target.value)}
+            onChange={(e) => onChange('duration', e.target.value)}
           />
         </p>
       </div>
